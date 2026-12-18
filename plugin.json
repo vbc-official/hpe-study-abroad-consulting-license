@@ -1,0 +1,17 @@
+{
+  "name": "hpe-study-abroad-consulting-license",
+  "displayName": "Thủ tục xin Giấy chứng nhận hoạt động dịch vụ tư vấn du học",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hpe-study-abroad-consulting-license",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thủ tục xin Giấy chứng nhận hoạt động dịch vụ tư vấn du học - chuẩn bị hồ sơ và điều kiện nhân sự | AI Skill Y tế & Giáo dục",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hpe-study-abroad-consulting-license cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hpe-study-abroad-consulting-license"
+  ]
+}
